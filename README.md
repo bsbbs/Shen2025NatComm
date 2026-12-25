@@ -1,6 +1,6 @@
 # Early versus late noise differentially enhances or degrades context-dependent choice
 
-[DOI](https://doi.org/10.1038/s41467-025-59140-3)
+[DOI:10.1038/s41467-025-59140-3](https://doi.org/10.1038/s41467-025-59140-3)
 
 __Authors: Bo Shen, Duc Nguyen, Jailyn Wilson, Paul Glimcher, Kenway Louie__
 
