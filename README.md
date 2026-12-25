@@ -1,9 +1,6 @@
-# The stage at which neural noise arises determines whether context improves or degrades decision-making
+# Early versus late noise differentially enhances or degrades context-dependent choice
 
-
-
-[![Static Badge](https://img.shields.io/badge/bioRXiv-10.1101%2F2024.03.26.586597-red.svg?style=flat)](https://doi.org/10.1101/2024.03.26.586597) The DOI will be updated upon publication
-
+[DOI](https://doi.org/10.1038/s41467-025-59140-3)
 
 __Authors: Bo Shen, Duc Nguyen, Jailyn Wilson, Paul Glimcher, Kenway Louie__
 
@@ -21,7 +18,7 @@ __New York University, Grossman School of Medicine__
 
 # Overview
 
-This is a repository for a manuscript under review, titled "The stage at which neural noise arises determines whether context improves or degrades decision-making". It is accepted at *Nature Communications*. The DOI information will be updated upon publication.
+This is a repository for a manuscript under review, titled "Early versus late noise differentially enhances or degrades context-dependent choice".
 
 # Repo Contents
 
@@ -52,6 +49,8 @@ The package development version is tested on *Mac OSX*, *Linux* and *Windows* op
 
 # Citation
 
-For usage of the package and associated manuscript, please cite our [bioRXiv preprint](https://doi.org/10.1101/2024.03.26.586597).
+For usage of the package and associated manuscript, please cite our paper:
+Shen, B., Nguyen, D., Wilson, J., Glimcher, P. W., & Louie, K. (2025). Early versus late noise differentially enhances or degrades context-dependent choice. Nature Communications, 16(1), 3828. https://doi.org/10.1038/s41467-025-59140-3
+
 
 
